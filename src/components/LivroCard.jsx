@@ -17,7 +17,7 @@ function LivroCard({ livro, onFavoritoAlterado }) {
         imagem: livro.imagem || "",
       });
       setFavorito(resposta.data.favorito);
-      if (onFavoritoAlterado) onFavoritoAlterado();
+      if (onFavoritoAlterado) onFavoritoAlterado(livro, resposta.data.favorito);
     } catch {
       alert("Não foi possível atualizar seus favoritos. Tente novamente.");
     } finally {

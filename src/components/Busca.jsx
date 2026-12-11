@@ -20,7 +20,7 @@ function Busca() {
       const resposta = await api.get("/livros", {
         params: { titulo, preco_max: precoMax, ordem, pagina: paginaDesejada },
       });
-      setResultado(resposta.data);   // TODO
+      setResultado(resposta.data);   
     } catch (erro) {
       setErro(erro.response?.data?.erro || "Não foi possível buscar os livros.");
     } finally {

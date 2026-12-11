@@ -4,6 +4,7 @@ import Login from "./src/components/Login";
 import Cadastro from "./src/components/Cadastro";
 import Cabecalho from "./src/components/Cabecalho";
 import Busca from "./src/components/Busca";
+import Favoritos from "./src/components/Favoritos";
 import "./src/styles/global.css";
 
 function App() {
@@ -55,7 +56,7 @@ function App() {
         <>
           <Cabecalho tela={tela} irPara={setTela} sair={sair} />
           {tela === "busca" && <Busca />}
-          {tela === "favoritos" && <h1>Favoritos (próximo passo)</h1>}
+          {tela === "favoritos" && (<Favoritos usuario={usuario} irParaBusca={() => setTela("busca")} />)}
           <footer className="rodape">
             <p>FindMyBook 2026</p>
           </footer>
