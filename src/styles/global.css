@@ -1,0 +1,19 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9F2;
+    color: #243b36;
+}
+
+/* o React coloca tudo dentro de <div id="root">; ele faz o rodapé ficar embaixo */
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
